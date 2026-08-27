@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Instant Game Analyzer</title>
+</head>
+<body>
+  <h1>Instant Game Analyzer</h1>
+  <p>Welcome to Instant Game Analyzer.</p>
+
+  <label>Enter game result:</label>
+  <input type="text" id="result" placeholder="Example: 1-0">
+
+  <button onclick="analyze()">Analyze</button>
+
+  <h2 id="output"></h2>
+
+  <script>
+    function analyze() {
+      const result = document.getElementById("result").value;
+
+      if (result.trim() === "") {
+        document.getElementById("output").innerText =
+          "Please enter a game result.";
+        return;
+      }
+
+      document.getElementById("output").innerText =
+        "Result received: " + result;
+    }
+  </script>
+</body>
+</html>
